@@ -1,0 +1,17 @@
+name: BFP RedisInsight candidate caller
+on:
+  push:
+    branches: [bfp-agent-review67-redis-8489a7a4]
+permissions:
+  contents: read
+jobs:
+  unit:
+    uses: ./.github/workflows/code-coverage.yml
+    with:
+      type: unit
+      resource_name: report-be
+  integration:
+    uses: ./.github/workflows/code-coverage.yml
+    with:
+      type: integration
+      resource_name: report-be
