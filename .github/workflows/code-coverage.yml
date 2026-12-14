@@ -63,11 +63,11 @@ jobs:
           # Determine status based on percentage
           get_status() {
               if [ "$(echo "$1 < 50" | bc)" -eq 1 ]; then
-                  echo "🔴"
+                  echo "馃敶"
               elif [ "$(echo "$1 < 80" | bc)" -eq 1 ]; then
-                  echo "🟡"
+                  echo "馃煛"
               else
-                  echo "🟢"
+                  echo "馃煝"
               fi
           }
 
